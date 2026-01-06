@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.db
+*.log
+# Ignore output Excel files but keep the input example if needed
+sites_scored.xlsx
+bad_sites_scored.xlsx
+.DS_Store
